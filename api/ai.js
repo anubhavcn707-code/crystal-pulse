@@ -7,7 +7,7 @@ const ALLOWED_TASKS = new Set([
 
 const MAX_PAYLOAD_BYTES = 24 * 1024;
 const GROQ_API_URL = 'https://api.groq.com/openai/v1/chat/completions';
-const GROQ_MODEL = 'llama-3.3-70b-versatile';
+const GROQ_MODEL = "openai/gpt-oss-120b";
 const SERVER_TIMEOUT_MS = 13500;
 
 function isValidScore(value) {
